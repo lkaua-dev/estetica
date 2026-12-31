@@ -15,14 +15,13 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="icons.css">
     <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
     <style>
       :root {
         --dk: #0c1523;
         --nv: #192338;
         --ac: #8fb3e2;
-        --ad: #31487a;
         --g3: #d1d5db;
         --g4: #9ca3af;
         --g5: #6b7280;
@@ -950,8 +949,7 @@
       }
 
       .gi::after {
-        content: "\e3d4";
-        font-family: "Phosphor";
+        content: "";
         position: absolute;
         right: 0.9rem;
         bottom: 0.9rem;
@@ -1480,7 +1478,7 @@
     <div id="cr"></div>
     <div id="zoomModal" role="dialog" aria-modal="true" aria-hidden="true">
       <button class="zoomClose" type="button" aria-label="Fechar imagem ampliada">
-        <i class="ph ph-x"></i></button
+        <i aria-hidden="true" class="ph ph-x"></i></button
       ><img id="zoomImg" src="" alt="Imagem ampliada" />
     </div>
 
@@ -1501,7 +1499,7 @@
         aria-controls="mn"
         aria-expanded="false"
       >
-        <i class="ph ph-list"></i>
+        <i aria-hidden="true" class="ph ph-list"></i>
       </button>
     </header>
     <div id="mn" aria-hidden="true">
@@ -1533,11 +1531,11 @@
         </p>
         <div class="hbt">
           <a href="#contato" class="btn wa mag"
-            ><i class="ph-fill ph-whatsapp-logo" style="font-size: 1.2rem"></i>
+            ><i aria-hidden="true" class="ph-fill ph-whatsapp-logo" style="font-size: 1.2rem"></i>
             Falar no WhatsApp</a
           >
           <a href="#ritual" class="btn ol mag"
-            >Descobrir meu tratamento <i class="ph ph-arrow-down"></i
+            >Descobrir meu tratamento <i aria-hidden="true" class="ph ph-arrow-down"></i
           ></a>
         </div>
       </div>
@@ -1603,7 +1601,7 @@
         </div>
         <div class="svg">
           <div class="svc rv d1">
-            <div class="svi"><i class="ph ph-sparkle"></i></div>
+            <div class="svi"><i aria-hidden="true" class="ph ph-sparkle"></i></div>
             <h4>Auriculoterapia</h4>
             <p>
               A auriculoterapia é uma técnica que estimula pontos na orelha para
@@ -1616,11 +1614,11 @@
               data-wa="Olá! Quero saber mais sobre a Auriculoterapia."
               target="_blank"
               rel="noopener"
-              >Agendar este tratamento <i class="ph ph-arrow-right"></i
+              >Agendar este tratamento <i aria-hidden="true" class="ph ph-arrow-right"></i
             ></a>
           </div>
           <div class="svc rv d2">
-            <div class="svi"><i class="ph ph-drop"></i></div>
+            <div class="svi"><i aria-hidden="true" class="ph ph-drop"></i></div>
             <h4>Massagem Relaxante</h4>
             <p>
               Massagem que estimula o sistema linfático, reduz inchaço, melhora
@@ -1632,11 +1630,11 @@
               data-wa="Olá! Quero saber mais sobre a Massagem Relaxante."
               target="_blank"
               rel="noopener"
-              >Agendar este tratamento <i class="ph ph-arrow-right"></i
+              >Agendar este tratamento <i aria-hidden="true" class="ph ph-arrow-right"></i
             ></a>
           </div>
           <div class="svc rv d3">
-            <div class="svi"><i class="ph ph-hands-clapping"></i></div>
+            <div class="svi"><i aria-hidden="true" class="ph ph-hands-clapping"></i></div>
             <h4>Ventosaterapia</h4>
             <p>
               A ventosaterapia é uma técnica antiga que usa ventosas para criar
@@ -1649,7 +1647,7 @@
               data-wa="Olá! Quero saber mais sobre a Ventosaterapia."
               target="_blank"
               rel="noopener"
-              >Agendar este tratamento <i class="ph ph-arrow-right"></i
+              >Agendar este tratamento <i aria-hidden="true" class="ph ph-arrow-right"></i
             ></a>
           </div>
         </div>
@@ -1689,7 +1687,7 @@
             redes sociais.
           </p>
           <div class="aviso">
-            <i class="ph-fill ph-flower-lotus" style="font-size: 1.3rem"></i
+            <i aria-hidden="true" class="ph-fill ph-flower-lotus" style="font-size: 1.3rem"></i
             ><span
               ><strong>Aviso:</strong> atendimento exclusivo para o público
               feminino.</span
@@ -1702,7 +1700,7 @@
               target="_blank"
               rel="noopener"
               class="btn wa mag"
-              ><i
+              ><i aria-hidden="true"
                 class="ph-fill ph-whatsapp-logo"
                 style="font-size: 1.25rem"
               ></i>
@@ -1713,7 +1711,7 @@
               target="_blank"
               rel="noopener"
               class="btn ig mag"
-              ><i
+              ><i aria-hidden="true"
                 class="ph-fill ph-instagram-logo"
                 style="font-size: 1.25rem"
               ></i>
@@ -1721,7 +1719,7 @@
             >
           </div>
           <button class="shr" id="shr" type="button">
-            <i class="ph ph-share-network"></i>
+            <i aria-hidden="true" class="ph ph-share-network"></i>
             <span>Indicar para uma amiga</span>
           </button>
         </div>
@@ -1734,13 +1732,13 @@
         <div class="ftc">
           &copy; <span id="year"></span> Mikaely Yasmin Gomes.
           <a href="direitos-autorais.html"
-            >Todos os direitos reservados. <i class="ph ph-link"></i
+            >Todos os direitos reservados. <i aria-hidden="true" class="ph ph-link"></i
           ></a>
         </div>
         <span class="dev-info"
           >Desenvolvido por
           <a href="https://github.com/lkaua-dev" target="_blank" rel="noopener"
-            ><i class="ph-fill ph-github-logo"></i>Lucas</a
+            ><i aria-hidden="true" class="ph-fill ph-github-logo"></i>Lucas</a
           ></span
         >
       </div>
@@ -1753,7 +1751,7 @@
       target="_blank"
       rel="noopener"
       aria-label="Falar no WhatsApp"
-      ><i class="ph-fill ph-whatsapp-logo"></i
+      ><i aria-hidden="true" class="ph-fill ph-whatsapp-logo"></i
     ></a>
 
     <script>
@@ -1817,7 +1815,7 @@
         hb.setAttribute("aria-expanded", String(o));
         hb.setAttribute("aria-label", o ? "Fechar menu" : "Abrir menu");
         mn.setAttribute("aria-hidden", String(!o));
-        hb.innerHTML = `<i class="ph ph-${o ? "x" : "list"}"></i>`;
+        hb.innerHTML = `<i aria-hidden="true" class="ph ph-${o ? "x" : "list"}"></i>`;
       }
       hb.onclick = (e) => {
         e.stopPropagation();
@@ -1996,7 +1994,7 @@
               (a, b) => (sc[b] || 0) - (sc[a] || 0),
             )[0],
             t = T[k];
-          qz.innerHTML = `<div class="qs qr"><p class="lbl">Seu tratamento ideal</p><h3>${t.n}</h3><p>${t.d}</p><a class="btn wa mag" target="_blank" rel="noopener" href="${wa(`Olá! Fiz o teste no seu site e o resultado foi ${t.n}. Gostaria de agendar uma avaliação.`)}"><i class="ph-fill ph-whatsapp-logo"></i> Agendar ${t.n}</a><button class="qrs" id="qrs" type="button">Refazer o teste</button><small>Uma sugestão para começar: na avaliação, o protocolo é definido para você.</small></div>`;
+          qz.innerHTML = `<div class="qs qr"><p class="lbl">Seu tratamento ideal</p><h3>${t.n}</h3><p>${t.d}</p><a class="btn wa mag" target="_blank" rel="noopener" href="${wa(`Olá! Fiz o teste no seu site e o resultado foi ${t.n}. Gostaria de agendar uma avaliação.`)}"><i aria-hidden="true" class="ph-fill ph-whatsapp-logo"></i> Agendar ${t.n}</a><button class="qrs" id="qrs" type="button">Refazer o teste</button><small>Uma sugestão para começar: na avaliação, o protocolo é definido para você.</small></div>`;
           $("#qrs").onclick = () => {
             step = 0;
             sc = {};
